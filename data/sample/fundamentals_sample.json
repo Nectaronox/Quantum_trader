@@ -1,0 +1,36 @@
+[
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "country": "US",
+    "period": "FY2025_SAMPLE",
+    "currency": "USD",
+    "revenue": 245000000000,
+    "operating_income": 109000000000,
+    "net_income": 88000000000,
+    "cash_from_operations": 119000000000,
+    "capex": 56000000000,
+    "total_debt": 102000000000,
+    "cash": 75000000000,
+    "shares": 7430000000,
+    "dilutive_items": "SBC and employee equity awards; sample value only",
+    "stock_based_compensation": 12000000000
+  },
+  {
+    "company": "Samsung Electronics",
+    "ticker": "005930.KS",
+    "country": "KR",
+    "period": "FY2025_SAMPLE",
+    "currency": "KRW",
+    "revenue": 300000000000000,
+    "operating_income": 36000000000000,
+    "net_income": 33000000000000,
+    "cash_from_operations": 72000000000000,
+    "capex": 53000000000000,
+    "total_debt": 18000000000000,
+    "cash": 95000000000000,
+    "shares": 6792669250,
+    "dilutive_items": "Treasury stock, preferred shares, employee equity plans; sample value only",
+    "stock_based_compensation": null
+  }
+]

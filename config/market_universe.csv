@@ -1,0 +1,11 @@
+symbol,stooq_symbol,asset_class,region,role
+SPY,spy.us,equity,US,broad_equity
+QQQ,qqq.us,equity,US,growth_equity
+IWM,iwm.us,equity,US,small_cap
+TLT,tlt.us,rates,US,long_duration
+IEF,ief.us,rates,US,intermediate_duration
+GLD,gld.us,commodity,Global,gold
+USO,uso.us,commodity,US,oil
+UUP,uup.us,fx,US,dollar
+HYG,hyg.us,credit,US,high_yield
+LQD,lqd.us,credit,US,investment_grade

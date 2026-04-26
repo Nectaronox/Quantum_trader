@@ -1,0 +1,35 @@
+{
+  "hardware_profiles": {
+    "local_5080": {
+      "role": "fast experiments, small adapters, dataset validation",
+      "recommended_training": ["SFT LoRA/QLoRA on 3B-8B instruct models", "classification heads", "embedding/reranker experiments"],
+      "notes": "Keep sequence length conservative until measured VRAM is known."
+    },
+    "remote_4090": {
+      "role": "main single-GPU research fine-tuning",
+      "recommended_training": ["QLoRA 7B-14B", "LoRA 8B with longer context", "batch evaluation jobs"],
+      "notes": "Use gradient accumulation and checkpointing."
+    },
+    "remote_3xh100": {
+      "role": "large-model adapters, multi-GPU inference, heavier backtests",
+      "recommended_training": ["LoRA/QLoRA 32B-70B", "distributed training", "larger synthetic labeling runs"],
+      "notes": "Reserve for curated datasets and ablations, not first-pass noisy data."
+    }
+  },
+  "training_stages": [
+    "Build a point-in-time evidence dataset from filings, macro releases, market moves, and sourced news/social records.",
+    "Start with supervised fine-tuning for extraction and structured reasoning, not direct return prediction.",
+    "Evaluate on time-split holdouts. Never random-split time series or news events.",
+    "Use preference tuning only after you have audited good/bad analyst outputs.",
+    "Keep trading decisions rule-gated by risk checks; the model proposes evidence and scenarios."
+  ],
+  "baseline_lora": {
+    "method": "QLoRA",
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "learning_rate": 0.0002,
+    "epochs": 2,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+  }
+}

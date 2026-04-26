@@ -1,0 +1,37 @@
+{
+  "rss_feeds": [
+    {
+      "name": "Federal Reserve Press Releases",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "topics": ["central_bank", "rates", "liquidity"]
+    },
+    {
+      "name": "SEC Press Releases",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "topics": ["regulation", "market_structure"]
+    }
+  ],
+  "gdelt_queries": [
+    {
+      "name": "geopolitical_risk",
+      "query": "(war OR missile OR sanctions OR invasion OR ceasefire OR election OR coup OR blockade)",
+      "max_records": 25
+    },
+    {
+      "name": "energy_supply",
+      "query": "(oil OR gas OR LNG OR pipeline OR OPEC OR refinery) (sanctions OR outage OR strike OR attack)",
+      "max_records": 25
+    }
+  ],
+  "x_queries": [
+    {
+      "name": "market_mood",
+      "query": "(stocks OR SPY OR QQQ OR bonds OR oil OR bitcoin) lang:en -is:retweet",
+      "max_results": 25
+    }
+  ],
+  "notes": [
+    "Use official APIs, licensed feeds, RSS, and vendor data. Do not bypass platform access controls.",
+    "Every record should preserve collected_at, published_at, source, url, raw_id, and raw payload hash."
+  ]
+}

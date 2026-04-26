@@ -1,0 +1,37 @@
+[
+  {
+    "name": "policy_rate",
+    "fred_id": "FEDFUNDS",
+    "description": "Effective Federal Funds Rate"
+  },
+  {
+    "name": "cpi",
+    "fred_id": "CPIAUCSL",
+    "description": "Consumer Price Index for All Urban Consumers"
+  },
+  {
+    "name": "unemployment",
+    "fred_id": "UNRATE",
+    "description": "Civilian Unemployment Rate"
+  },
+  {
+    "name": "ten_year_yield",
+    "fred_id": "DGS10",
+    "description": "10-Year Treasury Constant Maturity Rate"
+  },
+  {
+    "name": "two_year_yield",
+    "fred_id": "DGS2",
+    "description": "2-Year Treasury Constant Maturity Rate"
+  },
+  {
+    "name": "ten_year_breakeven",
+    "fred_id": "T10YIE",
+    "description": "10-Year Breakeven Inflation Rate"
+  },
+  {
+    "name": "high_yield_spread",
+    "fred_id": "BAMLH0A0HYM2",
+    "description": "ICE BofA US High Yield Option-Adjusted Spread"
+  }
+]

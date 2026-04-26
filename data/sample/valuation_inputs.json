@@ -1,0 +1,36 @@
+{
+  "company": "Sample Growth Co",
+  "base_revenue": 1000000000,
+  "cash": 120000000,
+  "debt": 300000000,
+  "shares": 50000000,
+  "book_value": 650000000,
+  "ebitda": 180000000,
+  "net_income": 85000000,
+  "scenarios": {
+    "bear": {
+      "revenue_growth": 0.03,
+      "ebit_margin": 0.12,
+      "tax_rate": 0.23,
+      "reinvestment_rate": 0.55,
+      "wacc": 0.105,
+      "terminal_growth": 0.015
+    },
+    "base": {
+      "revenue_growth": 0.07,
+      "ebit_margin": 0.17,
+      "tax_rate": 0.22,
+      "reinvestment_rate": 0.42,
+      "wacc": 0.09,
+      "terminal_growth": 0.025
+    },
+    "bull": {
+      "revenue_growth": 0.11,
+      "ebit_margin": 0.22,
+      "tax_rate": 0.21,
+      "reinvestment_rate": 0.35,
+      "wacc": 0.08,
+      "terminal_growth": 0.03
+    }
+  }
+}

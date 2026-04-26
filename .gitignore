@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.mypy_cache/
+.ruff_cache/
+.pip-tmp/
+.venv/
+venv/
+.env
+*.egg-info/
+build/
+dist/
+
+# Keep sample data, but avoid accidentally committing large vendor/API dumps.
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed outputs are reproducible from scripts.
+data/processed/*
+!data/processed/.gitkeep
